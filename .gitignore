@@ -1,9 +1,12 @@
+
 # Ignoruje adresář .vagrant/ s metadaty
 .vagrant/
 
-# Ignoruje všechny soubory .box, kvůli velikosti
-*.box
+.git/
+
+.images/
 
 .docs/
 
-.git/
+# Ignoruje všechny soubory .box, kvůli velikosti
+*.box
