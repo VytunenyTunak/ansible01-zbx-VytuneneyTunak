@@ -3,3 +3,7 @@
 
 # Ignoruje všechny soubory .box, kvůli velikosti
 *.box
+
+.docs/
+
+.git/
